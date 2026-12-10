@@ -4,6 +4,8 @@ services:
     # . は compose.yaml があるリポジトリのルートを指す。
     # Compose はそのディレクトリの Dockerfile を使ってイメージをビルドする。
     build: .
+    # ビルドしたイメージの名前。local は手元の練習環境を識別するタグ。
+    image: linux-practice:local
     volumes:
       # リポジトリ内の Linux 演習用フォルダをコンテナ内の /workspace にマウントする。
       - "./05-基盤・インフラ/linux/linux-practice-files:/workspace"
